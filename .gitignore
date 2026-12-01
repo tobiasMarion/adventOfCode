@@ -1,0 +1,9 @@
+# Advent of Code inputs must not be shared
+# https://adventofcode.com/about#faq_copying
+input.txt
+input*.txt
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
