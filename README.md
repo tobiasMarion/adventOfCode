@@ -15,8 +15,11 @@ editions/
 ## Running
 
 ```sh
-python editions/2026/day01/solution.py < editions/2026/day01/input.txt
+uv run aoc 3        # day 3 of the latest edition
+uv run aoc 2026 3   # day 3 of 2026
 ```
+
+This runs `editions/<year>/day<NN>/solution.py` with `input.txt` as stdin.
 
 ## Code quality
 
